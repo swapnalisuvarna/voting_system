@@ -1,0 +1,81 @@
+<html>
+    <head>
+     <style>
+                     body{
+	    margin:0px;
+	   
+	    background-image:url(finalback.jpg);
+        background-size: 100%;
+        background-position: right bottom, left top;
+         background-repeat: no-repeat, repeat;
+	    color:black;
+        font-family: "Lucida Console", "Courier New", monospace;
+	           }
+               #logo{
+                text-align: center;
+                font-size: larger;
+                font-family: 'Courier New', Courier, monospace;
+                font-weight: 900;
+                padding-top:1%;
+               }
+               #log{
+                
+                background-color:skyblue;
+                width:40%;
+                height:60%;
+                margin-top:3%;
+                margin-left:25%;
+                padding:2%;
+                       }
+                       input[type=text] {
+  width: 60%;
+  padding: 12px 20px;
+  margin: 8px 0;
+  box-sizing: border-box;
+  border: 2px solid black;
+  border-radius: 4px;
+                       }
+                      input[type=password] {
+ 
+                width: 60%;  
+                padding: 12px 20px;
+  margin: 8px 0;
+  box-sizing: border-box;
+  border: 2px solid black;
+  border-radius: 4px;
+                       }
+					   
+     </style>
+	 <script>
+	 function demo(){
+	 var pwd=document.getElementById("pwd").value;
+	 if(pwd.length<8)
+	 {
+	 alert("Enter password greter than or equuals to 8 digit");
+	 }
+	 alert("Login Successfully!!!");
+	 }
+	 </script>
+	 
+    </head>
+   <body action="home.html">
+    <div id="logo" >
+            
+              
+        <h1>Mess Management System</h1>
+           
+</div>
+<hr>
+    <div id="log" style="border:1px solid black;">
+        <h2>Login</h2><br>
+        <form action="home.html">
+            <input type="text" placeholder="Enter Username" id="name" name="uname" required><br><br>
+            <input type="password" placeholder="Enter Password" id="pwd" name="pwd" required><br>
+            <br>
+            <button style="font-size: larger; border-radius: 2px; background-color:#f1f1f1" onclick="demo()">Login</button><br><br>
+             <h3>New member?<a href="registration.html">Register here</a></h3>
+        </form>
+
+    </div>
+   </body>
+</html>

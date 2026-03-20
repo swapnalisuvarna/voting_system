@@ -1,0 +1,144 @@
+<html>
+<head>
+<style>
+   body{
+	    margin:0px;
+	   
+	    background-image:url(finalback.jpg);
+        background-size: 100%;
+        background-position: right bottom, left top;
+         background-repeat: no-repeat, repeat;
+	    color:black;
+        font-family: "Lucida Console", "Courier New", monospace;
+	   }
+h1
+{
+font-size : 40px;
+margin-left:400px;
+margin-top:5px;
+}
+
+#img1
+{
+margin-left:30%;
+margin-top:3%;
+}
+
+#img2
+{
+margin-left:30%;
+margin-top:3%;
+
+}
+
+#img3
+{
+margin-left:30%;
+margin-top:3%;
+}
+#img4
+{
+margin-left:30%;
+margin-top:3%;
+}
+#img5
+{
+margin-left:30%;
+margin-top:3%;
+}
+
+#pre
+{
+margin-left:20%;
+font-size:larger;
+border-radius:2px;
+}
+
+#ne
+{
+margin-left:48%;
+font-size:larger;
+border-radius:2px;
+}
+
+.slideshow-container
+{
+max-width:500px;
+position :relative;
+margin :auto;
+}
+.myslides
+{
+display :none;
+}
+img
+{
+width: 60%;
+}
+</style>
+</head>
+
+<body>
+<h1>Mess management System</h1>
+&nbsp&nbsp&nbsp&nbsp
+<a href="#home">Home</a>&nbsp&nbsp&nbsp&nbsp
+<a href="aboutus.html">About Us</a>&nbsp&nbsp&nbsp&nbsp
+<a href="contactus.html">Contact Us</a>
+<hr>
+<div class="myslides">
+<div id="img1"> <img src="D:\Practice program\online voting\1.jpg" alt="Image 1"></div>
+</div>
+
+<div class="myslides">
+<div id="img2"><img src="D:\Practice program\online voting\2.jpg" alt="Image 2"></div>
+</div>
+
+<div class="myslides">
+<div id="img3"><img src="D:\Practice program\online voting\3.jpg" alt="Image 3"></div>
+</div>
+
+<div class="myslides">
+<div id="img4"><img src="D:\Practice program\online voting\4.jpg" alt="Image 3"></div>
+</div>
+<div class="myslides">
+<div id="img5"><img src="D:\Practice program\online voting\5.jpg" alt="Image 3"></div>
+</div>
+</div>
+
+<button onclick="prevSlide()" id="pre">Previous</button>
+
+<button onclick="nextSlide()" id="ne">Next</button>
+
+<script>
+var slideIndex=0;
+showSlide(slideIndex);
+function nextSlide()
+{
+showSlide(slideIndex+=1);
+}
+
+function prevSlide()
+{
+showSlide(slideIndex-=1);
+}
+
+function showSlide(index)
+{
+var slides=document.getElementsByClassName("myslides");
+   if(index>=slides.length)
+   {
+   slideIndex=0;
+    }
+     if(index<0)
+    {
+    slideIndex=slides.length-1;
+      }
+     for(var i=0;i<slides.length;i++)
+     {
+     slides[i].style.display="none";
+      }
+slides[slideIndex].style.display="block";
+}
+</script>
+</body>
+</html>

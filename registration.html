@@ -1,0 +1,174 @@
+<html>
+    <head>
+        <style>
+             
+             body{
+	    margin:0px;
+	   
+	    background-image:url(finalback.jpg);
+        background-size: 100%;
+        background-position: right bottom, left top;
+         background-repeat: no-repeat, repeat;
+	    color:black;
+        font-family: "Lucida Console", "Courier New", monospace;
+	           }
+               #logo{
+                text-align: center;
+                font-size: larger;
+                font-family: 'Courier New', Courier, monospace;
+                font-weight: 900;
+                padding-top:1%;
+               }
+			   
+               #register{
+                
+        background-color:skyblue;
+        width:50%;
+        height:100%;
+        margin-top:3%;
+        margin-left:23%;
+        padding:2%;
+               }
+               #main{
+                width:50%;
+                margin-left: 40px;
+                margin-top: 10px;
+
+               }
+               #register .tb{height:28px; width:230px; border:1px solid black; color:black; font-weight:bold;  opacity:0.9;}
+    
+    #register .tb:focus{height:28px; border:1px solid black; }
+    input[type=text] {
+  width: 100%;
+  
+  padding: 12px 20px;
+  margin: 8px 0;
+  box-sizing: border-box;
+  border: 2px solid rgb(17, 9, 9);
+  border-radius: 4px;
+ 
+}
+input[type=email] {
+  width: 100%;
+  padding: 12px 20px;
+  margin: 8px 0;
+  box-sizing: border-box;
+  border: 2px solid red;
+  border-radius: 4px;
+  
+}\
+
+input[type=number] {
+  width: 100%;
+  padding: 12px 20px;
+  margin: 8px 0;
+  box-sizing: border-box;
+  border: 2px solid red;
+  border-radius: 4px;
+ 
+}
+input[type=tel] {
+  width: 100%;
+  padding: 12px 20px;
+  margin: 8px 0;
+  box-sizing: border-box;
+  border: 2px solid red;
+  border-radius: 4px;
+ 
+}
+input[type=password] {
+  width: 100%;
+  padding: 12px 20px;
+  margin: 8px 0;
+  box-sizing: border-box;
+  border: 2px solid red;
+  border-radius: 4px;
+  
+}
+
+
+
+        </style>
+     <script>
+      function vali(){
+        phone = document.getElementById('phone').value;
+        pwd=document.getElementById('pwd').value;
+        name = document.getElementById('name').value;
+        uname = document.getElementById("uname").value;
+		t2=document.getElementById("t2").value;
+        var regName = /^[a-zA-Z]+( [a-zA-Z]+)+$/;
+        var regexPattern = /^[a-zA-Z0-9]+$/;
+		 var validRegex =/^\w+([\.-]?\w+)*@\w+([\.-]?\w+)*(\.\w{2,3})+$/;
+ 
+     if(phone.length!=10)
+        {
+          alert("Please enter Valid phone no!!");
+          return false;
+        }
+        else if(pwd.length<8)
+        {
+          alert("please enter password equals to or greater than 8 digits!!! ");
+          return false;
+        }
+       
+          else if(!regName.test(name)){
+               alert('please enter full name.');
+               return false;
+            }
+            else if(!regexPattern.test(uname))
+            {
+              alert("Please enter username with letters and numbers only");
+              return false;
+            }
+			alert("Registered Successfully!!!");
+      }
+ 
+     </script>
+    </head>
+    <body>
+        <div id="logo" >
+            
+              
+                   <h1>Mess Management System</h1>
+                      
+           </div>
+           <hr>
+          
+        </div>
+        </div>
+        <div id="register" >
+           <form method="post" action="login.html">
+           <h2>Registration</h2><hr>
+           <div id="main">
+           <input type="text" placeholder="Enter Full Name here" id="name" class="tb" name="name" required ><br><br>
+           <input type="email" placeholder="Enter Email_ID" id="t2" class="tb" required><br><br>
+           <input type="text" placeholder="Create Username" id="uname" name="uname" class="tb" required><br><br>
+            <input type="password" placeholder="Create Password" id="pwd" name="pwd" class="tb" required><br><br>
+            <input type="tel" placeholder="Enter mobileno" id="phone" class="tb" name="phone" required><br><br>
+            <textarea name="address" id="addr" cols="30" rows="3">Address goes here...</textarea><br>
+            Select Gender:<input type="radio" id="gen" name="gender" value="female">Female
+			<input type="radio" name="gender" value="male">male<br>
+			Select Meal Time:<input type="checkbox" id="break" value="break">BreakFast<br>
+			<input type="checkbox" id="lunch" value="lunch">Lunch<br>
+			<input type="checkbox" id="Dinner" value="dinner">Dinner<br>
+           <select id="role" name="role" class="tb" required>
+                <option hidden>Select Your Meal Type</option>
+                <option value="Veg">Veg Food</option>
+                <option value="Non-veg">Non veg Food</option>
+				<option value="Both">Both</option>
+               
+              </select>   <br><br>
+			  
+             <button style="font-size: larger; border-radius: 2px; background-color:#f1f1f1" onclick="return vali()">Register</button>
+             <br>
+            <h3>Already Register?<a href="login.html">Login here</a></h3>
+        </div>
+
+   
+            
+            
+           </form>  
+        </div>
+       
+        </body>
+        </html>
